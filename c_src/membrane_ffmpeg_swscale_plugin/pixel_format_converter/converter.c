@@ -105,6 +105,8 @@ void handle_destroy_state(UnifexEnv *env, State *state) {
 enum AVPixelFormat string_to_AVPixelFormat(char *format) {
   if (strcmp(format, "I420") == 0) {
     return AV_PIX_FMT_YUV420P;
+  } else if (strcmp(format, "I420_10LE") == 0) {
+    return AV_PIX_FMT_YUV420P10LE;
   } else if (strcmp(format, "I422") == 0) {
     return AV_PIX_FMT_YUV422P;
   } else if (strcmp(format, "I444") == 0) {

@@ -11,7 +11,19 @@ defmodule Membrane.FFmpeg.SWScale.PixelFormatConverter do
   alias __MODULE__.Native
   alias Membrane.{Buffer, RawVideo}
 
-  @supported_pixel_formats [:I420, :I422, :I444, :RGB, :BGRA, :RGBA, :NV12, :NV21, :AYUV, :YUY2]
+  @supported_pixel_formats [
+    :I420,
+    :I420_10LE,
+    :I422,
+    :I444,
+    :RGB,
+    :BGRA,
+    :RGBA,
+    :NV12,
+    :NV21,
+    :AYUV,
+    :YUY2
+  ]
 
   @spec supported_pixel_formats() :: [RawVideo.pixel_format()]
   def supported_pixel_formats(), do: @supported_pixel_formats
