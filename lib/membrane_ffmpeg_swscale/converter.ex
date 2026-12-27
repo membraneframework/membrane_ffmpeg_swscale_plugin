@@ -10,6 +10,7 @@ defmodule Membrane.FFmpeg.SWScale.Converter do
 
   Only the following pixel formats are supported, both as input and output:
   - I420
+  - I420_10LE
   - I422
   - I444
   - RGB
